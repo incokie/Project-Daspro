@@ -401,4 +401,4 @@ def jalankan_sistem():
 
 
 if __name__ == "__main__":
-    jalankan_sistem()
+    jalankan_sistem()propeler nuntuk dinamika
